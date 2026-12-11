@@ -1,0 +1,6 @@
+# Install torch from its CPU wheel index first (see README).
+torch>=2.6,<3
+transformers>=4.48,<5
+Pillow>=10.4,<13
+requests>=2.32,<3
+psutil>=6,<8

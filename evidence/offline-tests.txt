@@ -1,0 +1,43 @@
+.Generated 2 display items; stop=safety_limit. Credits: /tmp/tmpysyqb3a3/20261211T064045Z-5c72f975.jsonl
+.Generated 3 display items; stop=safety_limit. Credits: /tmp/tmp9exe36sz/20261211T064045Z-17ecf8a1.jsonl
+Mosaic complete. Press Enter for a new input.
+...Generated 1 display items; stop=safety_limit. Credits: /tmp/tmp6m7nhzph/20261211T064045Z-a343dcef.jsonl
+Mosaic complete. Press Enter for a new input.
+Generated 2 display items; stop=safety_limit. Credits: /tmp/tmp6m7nhzph/20261211T064046Z-8944e9eb.jsonl
+.............Text controller: 127.0.0.1:40743 (SSH tunnel)
+Text controller: 127.0.0.1:41545 (SSH tunnel)
+Generated 1 display items; stop=safety_limit. Credits: /tmp/tmp4wlvmemr/20261211T064046Z-2f9afde9.jsonl
+Mosaic complete. Press Enter for a new input.
+Generated 1 display items; stop=safety_limit. Credits: /tmp/tmp4wlvmemr/20261211T064046Z-a3f97d98.jsonl
+Mosaic complete. Press Enter for a new input.
+...........Text controller: 127.0.0.1:32901 (SSH tunnel)
+Generated 1 display items; stop=safety_limit. Credits: /tmp/tmpmshxzipp/20261211T064050Z-ba8240a3.jsonl
+Mosaic complete. Press Enter for a new input.
+.Text controller: 127.0.0.1:34135 (SSH tunnel)
+.Text controller: 127.0.0.1:35107 (SSH tunnel)
+.Text controller: 127.0.0.1:37153 (SSH tunnel)
+.Text controller: 127.0.0.1:38289 (SSH tunnel)
+.Text controller: 127.0.0.1:40013 (SSH tunnel)
+.Text controller: 127.0.0.1:42071 (SSH tunnel)
+.Text controller: 127.0.0.1:40179 (SSH tunnel)
+Generated 3 display items; stop=safety_limit. Credits: /tmp/tmp_0apbh4n/20261211T064051Z-3d9b2c2c.jsonl
+Session interrupted. Enter a new prompt.
+.Text controller: 127.0.0.1:35983 (SSH tunnel)
+Session interrupted. Enter a new prompt.
+.Generated 3 display items; stop=safety_limit. Credits: /tmp/tmp2xj2dde9/20261211T064051Z-2948c794.jsonl
+Mosaic complete. Press Enter for a new input.
+..............Session interrupted. Enter a new prompt.
+Generated 3 display items; stop=safety_limit. Credits: /tmp/tmpq2j10w4r/20261211T064051Z-faefb8c6.jsonl
+Session interrupted. Enter a new prompt.
+......Browser preview: http://127.0.0.1:35401 (forward this port over SSH)
+.Browser preview: http://127.0.0.1:33801 (forward this port over SSH)
+.Browser preview: http://127.0.0.1:38429 (forward this port over SSH)
+.Browser preview: http://127.0.0.1:40131 (forward this port over SSH)
+Session interrupted. Enter a new prompt.
+.Browser preview: http://127.0.0.1:35653 (forward this port over SSH)
+Browser preview: http://127.0.0.1:33229 (forward this port over SSH)
+.
+----------------------------------------------------------------------
+Ran 63 tests in 6.438s
+
+OK

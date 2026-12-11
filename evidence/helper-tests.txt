@@ -1,0 +1,18 @@
+test_clock_and_failure_slots (__main__.Helpers.test_clock_and_failure_slots) ... ok
+test_complete_words_and_prompt_extension (__main__.Helpers.test_complete_words_and_prompt_extension) ... ok
+test_content_length_early_rejection (__main__.Helpers.test_content_length_early_rejection) ... ok
+test_dimension_rejection_before_decode (__main__.Helpers.test_dimension_rejection_before_decode) ... ok
+test_pipeline_failure_placeholders_and_repeated_words (__main__.Helpers.test_pipeline_failure_placeholders_and_repeated_words) ... ok
+test_rate_limit_and_maxlag_retry_events (__main__.Helpers.test_rate_limit_and_maxlag_retry_events) ... ok
+test_retry_after_delta_and_date (__main__.Helpers.test_retry_after_delta_and_date) ... ok
+test_retry_budget (__main__.Helpers.test_retry_budget) ... ok
+test_rolling_dedup_and_exhaustion (__main__.Helpers.test_rolling_dedup_and_exhaustion) ... ok
+test_shared_cooldown_waits_before_new_request (__main__.Helpers.test_shared_cooldown_waits_before_new_request) ... ok
+test_stream_limit_without_content_length (__main__.Helpers.test_stream_limit_without_content_length) ... ok
+test_tiny_image_and_real_format (__main__.Helpers.test_tiny_image_and_real_format) ... ok
+test_underflow_preserves_head_word (__main__.Helpers.test_underflow_preserves_head_word) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.135s
+
+OK

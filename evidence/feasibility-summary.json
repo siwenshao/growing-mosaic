@@ -1,0 +1,189 @@
+{
+  "status": "measured",
+  "note": "Measured means executed, including failures. Artistic judgments and limitations are in ../FINDINGS.md.",
+  "source_statuses": {
+    "gpt2": "measured",
+    "wikimedia": "measured",
+    "throughput": "measured",
+    "pipeline": "measured"
+  },
+  "gpt2": {
+    "samples_100_tokens": 105,
+    "samples_512_tokens": 3,
+    "short_tokens_per_second": {
+      "n": 105,
+      "median": 21.665705011961865,
+      "p95": 21.94472135943787,
+      "min": 18.350734029370468,
+      "max": 21.99193859276541,
+      "mean": 21.401744635701526
+    },
+    "long_tokens_per_second": {
+      "n": 3,
+      "median": 19.82691078230983,
+      "p95": 19.880887419678672,
+      "min": 19.807669237791313,
+      "max": 19.886884823830766,
+      "mean": 19.840488281310638
+    },
+    "short_eos_count": 7,
+    "long_eos_count": 0,
+    "by_cap_and_temperature": [
+      {
+        "cap": 100,
+        "temperature": 0.7,
+        "samples": 35,
+        "EOS": 1,
+        "median tokens/s": 21.65,
+        "median seconds": 4.61,
+        "mean repeated words": 0.384,
+        "mean repeated trigrams": 0.114
+      },
+      {
+        "cap": 100,
+        "temperature": 1.0,
+        "samples": 35,
+        "EOS": 6,
+        "median tokens/s": 21.66,
+        "median seconds": 4.62,
+        "mean repeated words": 0.255,
+        "mean repeated trigrams": 0.018
+      },
+      {
+        "cap": 100,
+        "temperature": 1.3,
+        "samples": 35,
+        "EOS": 0,
+        "median tokens/s": 21.67,
+        "median seconds": 4.61,
+        "mean repeated words": 0.247,
+        "mean repeated trigrams": 0.003
+      },
+      {
+        "cap": 512,
+        "temperature": 0.7,
+        "samples": 1,
+        "EOS": 0,
+        "median tokens/s": 19.89,
+        "median seconds": 25.75,
+        "mean repeated words": 0.78,
+        "mean repeated trigrams": 0.46
+      },
+      {
+        "cap": 512,
+        "temperature": 1.0,
+        "samples": 1,
+        "EOS": 0,
+        "median tokens/s": 19.83,
+        "median seconds": 25.82,
+        "mean repeated words": 0.559,
+        "mean repeated trigrams": 0.023
+      },
+      {
+        "cap": 512,
+        "temperature": 1.3,
+        "samples": 1,
+        "EOS": 0,
+        "median tokens/s": 19.81,
+        "median seconds": 25.85,
+        "mean repeated words": 0.522,
+        "mean repeated trigrams": 0.015
+      }
+    ],
+    "peak_process_ram_mib": 957.09375
+  },
+  "wikimedia": {
+    "searches": 29,
+    "search_failures": 0,
+    "missing_results": 1,
+    "successful_images": 265,
+    "selection_failures": {
+      "dedup_exhausted": 2,
+      "no_results": 1
+    }
+  },
+  "throughput": {
+    "attempted_words": 40,
+    "successful_images": 40,
+    "successful_retrieval_rate": 1.0,
+    "search_seconds_all": {
+      "n": 40,
+      "median": 0.017925459000025512,
+      "p95": 1.3325149511000518,
+      "min": 0.01589776500031803,
+      "max": 1.9482431559999895,
+      "mean": 0.33417888864997847
+    },
+    "download_seconds_all_attempted": {
+      "n": 40,
+      "median": 0.358730463000029,
+      "p95": 1.1377412955498354,
+      "min": 0.09828663999996934,
+      "max": 4.109772733999762,
+      "mean": 0.4994445595749994
+    },
+    "thumbnail_download_seconds_successes": {
+      "n": 40,
+      "median": 0.3479367299999012,
+      "p95": 1.1298152298498958,
+      "min": 0.08357638800043787,
+      "max": 4.094827110000097,
+      "mean": 0.4868854315999897
+    },
+    "decode_prepare_seconds_successes": {
+      "n": 40,
+      "median": 0.013965482500225335,
+      "p95": 0.020849088600130013,
+      "min": 0.0022852160000184085,
+      "max": 0.023611197000263928,
+      "mean": 0.0125210899250078
+    },
+    "preparation_seconds_all": {
+      "n": 40,
+      "median": 0.41345178350002243,
+      "p95": 2.4336827514500543,
+      "min": 0.2703457780003191,
+      "max": 4.127964378999877,
+      "mean": 0.8336317006999707
+    },
+    "preparation_seconds_successes": {
+      "n": 40,
+      "median": 0.41345178350002243,
+      "p95": 2.4336827514500543,
+      "min": 0.2703457780003191,
+      "max": 4.127964378999877,
+      "mean": 0.8336317006999707
+    },
+    "failure_reasons": {},
+    "underflow_ticks": 0,
+    "sustained_one_real_image_per_second_in_this_run": true,
+    "sustained_outcome_slots_in_this_run": true,
+    "order_verified": true
+  },
+  "pipeline": {
+    "first_is_input": true,
+    "word_order_preserved": true,
+    "complete_display_items": true,
+    "duplicate_word_positions": {
+      "the": [
+        3,
+        5
+      ]
+    },
+    "successful_image_identities_unique_within_ten": true,
+    "placeholder_count": 0,
+    "real_image_count": 10
+  },
+  "peak_process_ram_mib_by_experiment": {
+    "gpt2": 957.09375,
+    "wikimedia": 277.4765625,
+    "throughput": 50.1328125,
+    "pipeline": 908.05078125
+  },
+  "network_totals": {
+    "attempts": 394,
+    "retry_attempts": 0,
+    "rate_limit_responses": 0
+  },
+  "peak_process_ram_mib": 36.73828125
+}

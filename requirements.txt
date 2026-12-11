@@ -1,0 +1,5 @@
+# setup_model.sh installs CPU PyTorch first and constrains the MPI build.
+# Prefer that script to installing this file directly.
+-r growing_mosaic/requirements.txt
+mpi4py==3.1.5
+

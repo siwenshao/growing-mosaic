@@ -1,0 +1,20 @@
+{
+  "checked_date": "2026-12-10",
+  "application_offline_tests": {
+    "passed": 63,
+    "failed": 0
+  },
+  "shared_helper_tests": {
+    "passed": 13,
+    "failed": 0
+  },
+  "python_sources_parse": true,
+  "launcher_shell_syntax": true,
+  "application_cli_help": true,
+  "primary_document_links": true,
+  "model_image_session_artifacts_excluded": true,
+  "ginger_full_physical_run_verified": false,
+  "note": "Submission-copy offline checks; no live wall restarted and no physical playback claimed.",
+  "github_published_at_time_of_checks": false,
+  "github_repository": "https://github.com/siwenshao/growing-mosaic"
+}
